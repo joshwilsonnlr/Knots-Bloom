@@ -80,7 +80,8 @@ footer a { text-decoration: underline; }
   .hero, .split, .product { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 700px) {
-  nav { display: none; }
+  .bar { flex-wrap: wrap; height: auto; padding: 10px 16px 12px; }
+  nav { display: flex; flex-wrap: wrap; gap: 12px 16px; width: 100%; margin: 0; }
   .brand span { display: none; }
   .masonry { columns: 2; }
 }

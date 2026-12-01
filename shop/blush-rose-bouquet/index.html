@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <base href="/Knots-Bloom/" />
+  <title>Blush Rose Bouquet — Knots & Bloom</title>
+  <link rel="icon" href="public/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,460&family=Outfit:wght@360;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="./"><img src="public/images/logo/knot-and-bloom-logo.jpg" alt="Knot & Bloom logo" /><span>Knots & Bloom</span></a>
+    <nav><a href="./">Home</a><a href="shop/" class="active">Shop</a><a href="about/">About</a><a href="journal/">Journal</a><a href="custom/">Custom</a><a href="gallery/">Gallery</a></nav>
+    <button id="bag-btn" type="button">Bag <b id="bag-count"></b></button>
+  </header>
+  <main><p class="muted"><a href="shop/">Shop</a> / <a href="shop/flowers/">flowers</a></p>
+  <article class="product">
+    <div><img src="public/images/homepage/handmade-crochet-flower-bouquet.jpg" alt="Handmade crochet rose bouquet in cream and blush on linen" /><div class="thumbs"><img src="public/images/homepage/handmade-crochet-flower-bouquet.jpg" alt="" /><img src="public/images/products/flowers/blush-crochet-rose.jpg" alt="" /><img src="public/images/collections/crochet-flowers-still-life.jpg" alt="" /></div></div>
+    <div><p class="eyebrow">Best seller</p><h1>Blush Rose Bouquet</h1><p>$68</p><p class="muted">A gathered bunch of crochet roses in cream and dusty blush, finished with sage leaves.</p><ul><li>Cotton yarn</li><li>About 9 inches across</li><li>Stem-free, sits in a vessel or box</li></ul><button class="btn" type="button" data-add="blush-rose-bouquet">Add to bag</button><p class="note">Photo is a studio stand-in until the real @knotbloom58 picture is uploaded.</p><p>More in this collection</p><div class="row"><a href="shop/butter-daisy-cluster/"><img src="public/images/products/flowers/crochet-daisies.jpg" alt="Cluster of handmade crochet daisies on linen" style="width:88px;height:88px;object-fit:cover;border-radius:12px" /></a><a href="shop/single-blush-rose/"><img src="public/images/products/flowers/blush-crochet-rose.jpg" alt="Single handmade crochet rose in dusty blush" style="width:88px;height:88px;object-fit:cover;border-radius:12px" /></a></div></div>
+  </article></main>
+  <footer>
+    <img src="public/images/logo/knot-and-bloom-logo.jpg" alt="" />
+    <div>
+      <p>Handmade crochet flowers, bags, and small gifts.</p>
+      <p><a href="shop/">Shop</a> · <a href="about/">About</a> · <a href="journal/">Journal</a> · <a href="custom/">Custom</a> · <a href="gallery/">Gallery</a></p>
+      <a href="https://www.instagram.com/knotbloom58/" target="_blank" rel="noreferrer">@knotbloom58</a>
+    </div>
+  </footer>
+  <aside id="drawer" hidden>
+    <div class="drawer">
+      <header><h2>Your bag</h2><button type="button" id="close-bag">Close</button></header>
+      <div id="bag-lines"></div>
+      <p class="note">Requests stay in this browser. Payment is not connected yet.</p>
+    </div>
+  </aside>
+  <script type="module" src="site.js"></script>
+</body>
+</html>
