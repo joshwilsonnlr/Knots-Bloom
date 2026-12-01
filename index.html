@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Knots & Bloom — handmade crochet</title>
+    <link rel="icon" href="public/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,460;9..144,560&family=Outfit:wght@360;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="#/">
+        <img src="public/images/logo/knot-and-bloom-logo.jpg" alt="Knot & Bloom crochet art logo" />
+        <span>Knots & Bloom</span>
+      </a>
+      <nav id="nav"></nav>
+      <button id="bag-btn" type="button" aria-label="Open bag">Bag <b id="bag-count"></b></button>
+    </header>
+    <main id="app"></main>
+    <footer>
+      <img src="public/images/logo/knot-and-bloom-logo.jpg" alt="" />
+      <div>
+        <p>Handmade crochet flowers, bags, and small gifts.</p>
+        <a href="https://www.instagram.com/knotbloom58/" target="_blank" rel="noreferrer">@knotbloom58</a>
+      </div>
+    </footer>
+    <aside id="drawer" hidden>
+      <div class="drawer">
+        <header><h2>Your bag</h2><button type="button" id="close-bag">Close</button></header>
+        <div id="bag-lines"></div>
+        <p class="note">Requests stay in this browser. Payment is not connected yet.</p>
+      </div>
+    </aside>
+    <script src="site.js"></script>
+  </body>
+</html>
