@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Review your handmade crochet selection and send a checkout request to Knots & Bloom. We will confirm availability, delivery, and payment details with you." />
+  <meta name="theme-color" content="#f7f3ee" />
+  <title>Checkout — Knots & Bloom handmade crochet</title>
+  <link rel="canonical" href="https://joshwilsonnlr.github.io/Knots-Bloom/checkout/" />
+  <link rel="icon" href="../public/favicon.svg" />
+  <link rel="stylesheet" href="../site.css" />
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="../"><img src="../public/images/logo/knot-and-bloom-logo.jpg" alt="Knots & Bloom logo" /><span>Knots & Bloom</span></a>
+    <nav aria-label="Main navigation"><a href="../">Home</a><a href="../shop/">Shop</a><a href="../about/">About</a><a href="../journal/">Journal</a><a href="../custom/">Custom</a><a href="../gallery/">Gallery</a></nav>
+    <a class="btn ghost" href="../shop/">Continue shopping</a>
+  </header>
+  <main>
+    <p class="eyebrow">Your order</p>
+    <h1>Checkout</h1>
+    <p class="muted">Review your handmade pieces and tell us how to reach you. We’ll confirm availability, delivery, the final total, and payment options before anything is charged.</p>
+    <div class="checkout-layout">
+      <section class="checkout-panel">
+        <h2>Contact and delivery</h2>
+        <p class="muted">Please include your country so the studio can confirm shipping and local payment details.</p>
+        <p id="checkout-empty" class="form-success" hidden>Your bag is empty. <a href="../shop/" class="underline">Browse the handmade crochet collection</a> and add something to get started.</p>
+        <form id="checkout-form">
+          <label>Full name<input name="name" autocomplete="name" required /></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" required /></label>
+          <label>Country or region<input name="country" autocomplete="country-name" required /></label>
+          <label>Delivery address<textarea name="address" autocomplete="street-address" rows="3" required></textarea></label>
+          <label>Order notes (optional)<textarea name="notes" rows="3" placeholder="Gift message, preferred colors, or delivery details"></textarea></label>
+          <button type="submit" class="btn">Send order request</button>
+          <p class="note">This preview website has no payment processor or order server connected. This request is saved only in this browser; it is not sent to the studio, and you will not be charged.</p>
+        </form>
+        <div id="checkout-confirmation" class="form-success" role="status" hidden><h2>Request saved on this device</h2><p>No payment was taken and the studio has not received your details. Please contact <a href="https://www.instagram.com/knotbloom58/" target="_blank" rel="noreferrer">@knotbloom58 on Instagram</a> to arrange your order and payment.</p><a class="btn" href="../shop/">Continue browsing</a></div>
+      </section>
+      <aside class="checkout-panel" aria-labelledby="summary-title">
+        <h2 id="summary-title">Order summary</h2>
+        <div id="checkout-lines"></div>
+        <div class="checkout-total"><strong>Estimated subtotal</strong><strong id="checkout-total">—</strong></div>
+        <p class="note">Shipping, taxes, and final payment amount are confirmed by the studio before purchase. Currency conversion is an estimate.</p>
+      </aside>
+    </div>
+  </main>
+  <footer></footer>
+  <script type="module" src="../site.js"></script>
+</body>
+</html>
