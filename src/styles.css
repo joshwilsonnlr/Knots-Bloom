@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Outfit", "Avenir Next", system-ui, sans-serif;
+  --color-bg: #f7f3ee;
+  --color-surface: #fffdf9;
+  --color-ink: #3a2f2a;
+  --color-muted: #7a6a62;
+  --color-blush: #c98584;
+  --color-blush-deep: #a56a69;
+  --color-sage: #7d8b78;
+  --color-line: #e6ddd4;
+  --color-sand: #efe6dc;
+  --radius: 1.25rem;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) { cursor: pointer; }
+  img { max-width: 100%; }
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 460;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
