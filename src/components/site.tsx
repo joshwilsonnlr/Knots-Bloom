@@ -19,9 +19,14 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg/90 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <Link to="/" className="display text-2xl text-ink">
-          Knots & Bloom
+      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-5">
+        <Link to="/" className="flex items-center gap-3" aria-label="Knots & Bloom home">
+          <img
+            src="/images/logo/knot-and-bloom-logo.jpg"
+            alt="Knot & Bloom crochet art logo"
+            className="h-14 w-14 rounded-full object-cover"
+          />
+          <span className="display hidden text-2xl text-ink sm:inline">Knots & Bloom</span>
         </Link>
         <nav className="hidden items-center gap-7 text-sm tracking-wide text-muted md:flex">
           {links.map((l) => (
@@ -141,7 +146,11 @@ export function SiteFooter() {
     <footer className="mt-20 border-t border-line bg-sand">
       <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 md:grid-cols-3">
         <div>
-          <p className="display text-3xl">Knots & Bloom</p>
+          <img
+            src="/images/logo/knot-and-bloom-logo.jpg"
+            alt="Knot & Bloom crochet art logo"
+            className="h-28 w-28 rounded-full object-cover"
+          />
           <p className="mt-2 max-w-xs text-sm text-muted">Handmade crochet flowers, bags, and small gifts. Studio photography on this site is a stand-in until Instagram photos from @knotbloom58 are uploaded.</p>
         </div>
         <div className="text-sm">
